@@ -4,6 +4,18 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-11-29: Who I help, How it works and a quick facts strip (pull request #8)
+**What changed**
+- New quick facts strip right under the top section: Start (available immediately), Type (interim or permanent), Location (Copenhagen, on-site or hybrid), Experience (CPA, 15+ years), Languages (English, Danish, Dutch). It replaces the separate "Engagement" block lower down, so the same facts are not shown twice.
+- New section "Who I help" with four cards: CFOs and Heads of Finance (leave or vacancy cover, extra capacity during close, audit or budget season, or a permanent hire), PE-backed and portfolio companies, growing companies and start-ups, and recruiters and interim agencies. It replaces the one small line "For CFOs, Heads of Finance..." in the top section. Menu now has "Who I help".
+- "How I work" is now "How it works" with four steps: First call, Agree scope and terms, Quick start, Clean handover. The middle step "Partner with management" is kept as the step after quick start.
+- Background tints swapped on About (now white) and Projects (now light blue) so the sections still alternate after Engagement was removed.
+- No CVR number in the footer yet: it will be added after the first assignment.
+
+**Why**
+- Maarten wants the strongest possible site for interim work, and for permanent roles. These ideas came from looking at another Copenhagen interim finance site: visitors see in seconds who it is for, how hiring works and the key facts. All wording sticks to what is true: no clients, testimonials or results are claimed.
+- The hidden Danish draft is not updated yet; it will be redone when the Danish version is reviewed.
+
 ## 2026-11-29: Slightly smaller text, more detail in "How I can help" (pull request #7)
 **What changed**
 - All text is about 6 to 10% smaller: body text 17 to 16 px, the big heading at most 72 px (was 80), section headings at most 36 px (was 40), card headings 19 px (was 21). Buttons, menu and other small text are 1 px smaller. On phones the text stays at least 16 px for normal reading.
