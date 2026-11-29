@@ -4,7 +4,7 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
-## 2026-11-29: Who I help, How it works and a quick facts strip (pull request #PR)
+## 2026-11-29: Who I help, How it works and a quick facts strip (pull request #8)
 **What changed**
 - New quick facts strip right under the top section: Start (available immediately), Type (interim or permanent), Location (Copenhagen, on-site or hybrid), Experience (CPA, 15+ years), Languages (English, Danish, Dutch). It replaces the separate "Engagement" block lower down, so the same facts are not shown twice.
 - New section "Who I help" with four cards: CFOs and Heads of Finance (leave or vacancy cover, extra capacity during close, audit or budget season, or a permanent hire), PE-backed and portfolio companies, growing companies and start-ups, and recruiters and interim agencies. It replaces the one small line "For CFOs, Heads of Finance..." in the top section. Menu now has "Who I help".
