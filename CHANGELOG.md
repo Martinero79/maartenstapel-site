@@ -9,10 +9,11 @@ Nothing goes live until Maarten merges the pull request himself.
 - All text is about 6 to 10% smaller: body text 17 to 16 px, the big heading at most 72 px (was 80), section headings at most 36 px (was 40), card headings 19 px (was 21). Buttons, menu and other small text are 1 px smaller. On phones the text stays at least 16 px for normal reading.
 - "Close and reporting" card now reads: "Month-end close, monthly and quarterly reporting, plus management and board reporting."
 - New card "Performance and variance analysis": measuring performance against budget, forecast and last year, explaining the variances and turning them into clear recommendations.
+- "Group reporting" card is now "Financial reporting": financial reporting for the group, including consolidation. Post-merger reporting was taken out (still in the track record, just not a headline service).
 - "How I can help" now shows its five cards in one row on a computer screen (one under the other on phones).
 
 **Why**
-- Maarten found the text a little large, and wanted monthly and quarterly reporting and variance analysis with recommendations to be visible.
+- Maarten found the text a little large, wanted monthly and quarterly reporting and variance analysis with recommendations to be visible, and prefers "Financial reporting" over a post-merger focus.
 - The hidden Danish draft is not updated yet; it will be redone when the Danish version is reviewed.
 
 ## 2026-11-27: Contact email is now maarten@maartenstapel.dk (pull request #6)
