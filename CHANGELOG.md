@@ -4,6 +4,17 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-11-29: Slightly smaller text, more detail in "How I can help" (pull request #7)
+**What changed**
+- All text is about 6 to 10% smaller: body text 17 to 16 px, the big heading at most 72 px (was 80), section headings at most 36 px (was 40), card headings 19 px (was 21). Buttons, menu and other small text are 1 px smaller. On phones the text stays at least 16 px for normal reading.
+- "Close and reporting" card now reads: "Month-end close, monthly and quarterly reporting, plus management and board reporting."
+- New card "Performance and variance analysis": measuring performance against budget, forecast and last year, explaining the variances and turning them into clear recommendations.
+- "How I can help" now shows its five cards in one row on a computer screen (one under the other on phones).
+
+**Why**
+- Maarten found the text a little large, and wanted monthly and quarterly reporting and variance analysis with recommendations to be visible.
+- The hidden Danish draft is not updated yet; it will be redone when the Danish version is reviewed.
+
 ## 2026-11-27: Contact email is now maarten@maartenstapel.dk (pull request #6)
 **What changed**
 - The "Get in touch" button, its email link and the search engine data now use maarten@maartenstapel.dk instead of hello@maartenstapel.dk.
