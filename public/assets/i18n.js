@@ -48,7 +48,8 @@
     "contact.h": "Kontakt mig",
     "contact.p": "Har I brug for interim økonomihjælp? Send en kort besked om stillingen, tidsrammen og opgaven, så vender jeg hurtigt tilbage.",
     "footer.loc": "Interim økonomi, København, Danmark",
-    "footer.privacy": "Ingen cookies, ingen sporing."
+    "footer.privacy": "Ingen cookies, ingen sporing.",
+    "footer.photo": "Foto:"
   };
   var META = {
     en: { title: document.title, desc: document.querySelector('meta[name="description"]').content },
