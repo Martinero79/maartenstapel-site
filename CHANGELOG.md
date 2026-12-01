@@ -4,6 +4,13 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-12-01: Make browsers fetch the newest CV
+**What changed**
+- The two "Download CV" links now point to `Maarten-Stapel-CV.pdf?v=2026-12-01` instead of `Maarten-Stapel-CV.pdf`. The file itself is the same.
+
+**Why**
+- Browsers keep files from /assets for up to an hour, so visitors (and Maarten) could still get the old CV after an update. The `?v=` date makes the link look new, so browsers download the current file. When the CV changes again, change the date in both links.
+
 ## 2026-12-01: New profile photo in the CV
 **What changed**
 - The round photo at the top of the CV (PDF) is now the new black and white portrait by Mette Hussmann, in the same crop as Maarten's other recent CV. Size, position, colours and all text are unchanged.
