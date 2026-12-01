@@ -4,6 +4,13 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-12-01: New profile photo in the CV
+**What changed**
+- The round photo at the top of the CV (PDF) is now the new black and white portrait by Mette Hussmann, in the same crop as Maarten's other recent CV. Size, position, colours and all text are unchanged.
+
+**Why**
+- Maarten asked for the CV to use the new profile photo, so the CV and the website show the same picture.
+
 ## 2026-12-01: All employers named in the top text
 **What changed**
 - The second sentence under the headline now names all seven employers, newest first: "CPA with 15+ years at Demant, EPOS, WSAudiology, Georg Jensen, Vistra, Nilfisk and A.P. Møller-Mærsk." It used to name four.
