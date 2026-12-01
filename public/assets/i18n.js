@@ -47,6 +47,7 @@
     "projects.3p": "En side om vin. Kommer snart.",
     "contact.h": "Kontakt mig",
     "contact.p": "Har I brug for interim økonomihjælp? Send en kort besked om stillingen, tidsrammen og opgaven, så vender jeg hurtigt tilbage.",
+    "contact.li": "Forbind på LinkedIn",
     "footer.loc": "Interim økonomi, København, Danmark",
     "footer.privacy": "Ingen cookies, ingen sporing.",
     "footer.photo": "Foto:"
