@@ -4,6 +4,13 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-12-01: All employers named in the top text
+**What changed**
+- The second sentence under the headline now names all seven employers, newest first: "CPA with 15+ years at Demant, EPOS, WSAudiology, Georg Jensen, Vistra, Nilfisk and A.P. Møller-Mærsk." It used to name four.
+
+**Why**
+- Maarten asked why EPOS, WSAudiology and Vistra were missing. The four came from the original CV summary, which picked the best-known names; listing all seven, newest first, shows the full and most recent track record. The Get in touch and Download CV buttons are still visible without scrolling on an iPhone 13.
+
 ## 2026-12-01: LinkedIn link, shorter top text, tighter phone layout, CV aligned
 **What changed**
 - LinkedIn (linkedin.com/in/maartenstapel) is now linked in three places: a "Connect on LinkedIn" button next to the email button in Get in touch, a link in the footer, and in the hidden search engine data ("sameAs"), which tells Google the profile and the website belong to the same person.
