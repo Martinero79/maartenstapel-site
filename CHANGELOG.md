@@ -4,6 +4,14 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-12-01: About text mentions Vesterbro
+**What changed**
+- The first About paragraph now says "based in Vesterbro (Copenhagen V), where I live with my family of four." It used to say "based in Copenhagen with my family."
+
+**Why**
+- Maarten asked to add where he lives. It makes the About section a little more personal and confirms he is local to Copenhagen.
+- The hidden Danish draft is not updated yet; it will be redone when the Danish version is reviewed.
+
 ## 2026-12-01: Photo credit for Mette Hussmann
 **What changed**
 - The footer at the bottom of the page now says "Photo: Mette Hussmann", with her name linking to her website (mettehussmann.dk).
