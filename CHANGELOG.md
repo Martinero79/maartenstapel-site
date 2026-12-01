@@ -4,6 +4,18 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-12-01: LinkedIn link, shorter top text, tighter phone layout, CV aligned
+**What changed**
+- LinkedIn (linkedin.com/in/maartenstapel) is now linked in three places: a "Connect on LinkedIn" button next to the email button in Get in touch, a link in the footer, and in the hidden search engine data ("sameAs"), which tells Google the profile and the website belong to the same person.
+- The text under the headline is now two sentences instead of five: "I keep budgets, forecasts and reporting on track when your finance team needs a senior pair of hands, fast. CPA with 15+ years at Demant, Nilfisk, Georg Jensen and A.P. Møller-Mærsk." Interim or permanent is still said in the green status pill and the quick facts.
+- Phones: the photo is smaller and sits to the right of the status pill, the two buttons sit side by side, and the menu (Who I help, Roles, Approach, About, Contact) now shows under the name instead of being hidden. On an iPhone 13 the Get in touch and Download CV buttons are now visible without scrolling (before: about 1.5 screens down).
+- Menu links now stop just below the sticky header, so section titles are not hidden behind it.
+- CV (PDF): "Group reporting: consolidation and post-merger reporting" now reads "Financial reporting: group reporting, including consolidation", and "Systems and process: SAP, EPM and BI rollouts…" now reads "Projects and implementations: finance projects, from planning and requirements through go-live and handover", matching the website. LinkedIn is added under Contact, and the email, website and LinkedIn lines in the CV are now clickable.
+
+**Why**
+- These are the four must-fix items from the pre-launch review: recruiters and CFOs check LinkedIn first, buyers should see the buttons in the first five seconds, and the CV and website should tell the same story.
+- Not changed: the Danish draft text (hidden) and the "AI: Claude, Copilot" skills line in the CV, which is Maarten's call.
+
 ## 2026-12-01: About text mentions Vesterbro
 **What changed**
 - The first About paragraph now says "based in Vesterbro (Copenhagen V), where I live with my family of four." It used to say "based in Copenhagen with my family."
