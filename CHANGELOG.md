@@ -4,6 +4,14 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-12-01: Photo credit for Mette Hussmann
+**What changed**
+- The footer at the bottom of the page now says "Photo: Mette Hussmann", with her name linking to her website (mettehussmann.dk).
+- Search engines are told that she took the photo (photographer and credit in the site's structured data, which Google Images can show as "Credit").
+
+**Why**
+- Maarten wants to credit the photographer of his profile photo. A small credit in the footer is the usual way on personal sites, and keeps the top section clean.
+
 ## 2026-12-01: Profile photo in the top section
 **What changed**
 - Maarten's black and white portrait is now in the top section of the page: to the right of the headline on a computer, and as a smaller photo above the headline on phones.
