@@ -4,6 +4,17 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-12-01: Profile photo in the top section
+**What changed**
+- Maarten's black and white portrait is now in the top section of the page: to the right of the headline on a computer, and as a smaller photo above the headline on phones.
+- The photo is cropped from head to mid-chest so the face stays prominent, with rounded corners and a soft shadow that fit the Nordic Blue look. It works in both light and dark mode.
+- It is optimised for fast loading: modern WebP files (13 KB for phones, 55 KB for large screens) with JPEG versions as a fallback for older browsers. The original 2401 x 3600 photo is not put online.
+- It has a description for screen readers and search engines ("Portrait of Maarten Stapel, interim finance professional in Copenhagen, in a dark suit and white shirt").
+- New share image (1200 x 630, head and shoulders) so a preview with the photo appears when the site link is shared on LinkedIn, Slack, WhatsApp and so on. The photo is also added to the search engine data about Maarten.
+
+**Why**
+- A professional photo makes a personal site more trustworthy and personal: hiring managers and recruiters see who they would be working with.
+
 ## 2026-11-29: Who I help, How it works and a quick facts strip (pull request #8)
 **What changed**
 - New quick facts strip right under the top section: Start (available immediately), Type (interim or permanent), Location (Copenhagen, on-site or hybrid), Experience (CPA, 15+ years), Languages (English, Danish, Dutch). It replaces the separate "Engagement" block lower down, so the same facts are not shown twice.
