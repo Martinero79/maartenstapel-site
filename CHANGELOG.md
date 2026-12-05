@@ -4,6 +4,28 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-12-05: Site is now fully about interim work, tighter sections, humbler wording
+**What changed**
+- Every mention of permanent roles is gone: the green status line now says "Available immediately for interim work", the quick facts say "Interim, full-time or part-time", and the Who I help text, How it works steps, Get in touch text, footer and the hidden search engine text (page description, link preview text and structured data) no longer mention permanent roles.
+- "Full-time or part-time" (a few days a week) is now said in a few places, so part-time CFO or fractional clients know that is possible too.
+- Three overlapping sections became two, in the order a client reads them:
+  1. **Who I help**: who it is for and the typical situations (leave or vacancy cover, busy close, audit or budget season, projects). The start-up CFO card from "Roles I take on" is folded into the "Growing companies and start-ups" card. "Recruiters and interim agencies" is now "Interim agencies".
+  2. **What I do** (was "Roles I take on" + "How I can help"): one line with the typical interim roles as small labels, a note that I can also lead a small FP&A and controlling team, then the same six topic cards as before (light wording tweaks only).
+- The menu item "Roles" is now "What I do". The menu spacing on phones is a little tighter so all five items fit on an iPhone 13.
+- Track record, softer wording:
+  - Demant: "Contributed to ~80% EBIT-to-FCF conversion as part of a team effort" is now "Helped build a stronger focus on cash and working capital, as part of a team effort while Demant reached around 80% EBIT-to-FCF conversion".
+  - Demant: "Turned board reporting from text-heavy decks into insight-driven narratives" is now "Helped move board reporting from text-heavy decks to clearer, insight-driven narratives".
+  - Vistra: "a key financial lead in consolidating independent businesses" is now "part of the finance work to bring independent businesses together".
+
+**Why**
+- Feedback from a former colleague: a site that targets both clients and employers serves neither well, and a client considering a fractional CFO wonders what happens if a permanent job comes along. Maarten decided the site is 100% for interim clients; LinkedIn and the CV cover the rest.
+- The three sections repeated each other. Two sections in a clear order make the offer easier to read.
+- The 80% figure is Demant's result, achieved as a team. Denmark is a small market and claiming company results as your own can come across as bragging, so the wording credits the company and team.
+
+**Not changed (flagged)**
+- The CV (PDF) still has the old Demant wording ("Contributed to ~80%…", "Turned board reporting…"). It does not mention permanent roles. It can be updated in a follow-up.
+- The hidden Danish draft text has not been updated.
+
 ## 2026-12-01: Make browsers fetch the newest CV
 **What changed**
 - The two "Download CV" links now point to `Maarten-Stapel-CV.pdf?v=2026-12-01` instead of `Maarten-Stapel-CV.pdf`. The file itself is the same.
