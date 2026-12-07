@@ -120,3 +120,8 @@ a.card.link{color:inherit;display:block;text-decoration:none}a.card.link:hover{b
 @media (max-width:860px){.qf{grid-template-columns:repeat(2,1fr)}.qf>div{border-left:0;padding:14px 0;border-top:1px solid var(--line)}.qf>div:nth-child(-n+2){border-top:0}.qf>div:nth-child(odd){padding-right:12px}}
 .pills{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:16px 0 0}
 .pills li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px;font-weight:600}
+/* Values (2026-12-07): four short cards, two per row on phones */
+.grid.values{grid-template-columns:repeat(4,1fr)}
+.grid.values .card{padding:20px}
+.grid.values h3{font-size:18px;margin-bottom:4px}
+@media (max-width:860px){.grid.values{grid-template-columns:repeat(2,1fr);gap:12px}.grid.values .card{padding:16px}.grid.values h3{font-size:16px}}
