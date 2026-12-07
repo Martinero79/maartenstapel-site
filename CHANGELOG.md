@@ -4,6 +4,17 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-12-07: Vistra: "controls" becomes "commercial and operational KPIs"
+**What changed**
+- Track record, Vistra line on the website now ends "...into one group with consistent reporting and commercial and operational KPIs." (was "...reporting and controls.").
+- The downloadable CV has the same change in its Vistra bullet. Nothing else in the CV changed. CV download links bumped to `?v=2026-12-07b` so browsers fetch the new file.
+
+**Why**
+- Maarten implemented commercial and operational KPIs at Vistra and wants that named, instead of the more generic "controls".
+
+**Not changed (flagged)**
+- The CV's Vistra bullet still starts "Key financial lead in consolidating...", while the website uses the softer "part of the finance work to bring... together". Left as is for now.
+
 ## 2026-12-07: New "Values" row above How it works
 **What changed**
 - A new "Values" heading with four small cards, the same values as on my CV:
