@@ -4,6 +4,20 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-12-07: New "Values" row above How it works
+**What changed**
+- A new "Values" heading with four small cards, the same values as on my CV:
+  - **Drive**: Moving things forward
+  - **Trust**: I do what I say
+  - **Collaboration**: Across stakeholders
+  - **Honesty**: Constructive, and clear
+- It sits at the top of the Approach part of the page, just above "How it works". On phones the cards show two per row.
+- The short intro under "How it works" used to list values ("Ownership, quality and structure, and clear communication…"). That would now repeat or clash with the new cards, so it now reads "From the first call to a clean handover, in five simple steps."
+- The hidden Danish draft has matching Danish text for the four values (still switched off).
+
+**Why**
+- Maarten wants his values on the site, matching his CV. Putting them next to "How it works" shows how he works right before the steps of an assignment, and keeps the light and blue background pattern of the page unchanged.
+
 ## 2026-12-05: Site is now fully about interim work, tighter sections, humbler wording
 **What changed**
 - Every mention of permanent roles is gone: the green status line now says "Available immediately for interim work", the quick facts say "Interim, full-time or part-time", and the Who I help text, How it works steps, Get in touch text, footer and the hidden search engine text (page description, link preview text and structured data) no longer mention permanent roles.
