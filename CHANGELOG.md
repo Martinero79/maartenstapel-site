@@ -14,9 +14,13 @@ Nothing goes live until Maarten merges the pull request himself.
 - It sits at the top of the Approach part of the page, just above "How it works". On phones the cards show two per row.
 - The short intro under "How it works" used to list values ("Ownership, quality and structure, and clear communication…"). That would now repeat or clash with the new cards, so it now reads "From the first call to a clean handover, in five simple steps."
 - The hidden Danish draft has matching Danish text for the four values (still switched off).
+- The downloadable CV (PDF) now shows the same four values in its sidebar. Only the Values block changed; everything else in the web CV is exactly as before. The download links were bumped to `?v=2026-12-07` so browsers fetch the new file.
 
 **Why**
 - Maarten wants his values on the site, matching his CV. Putting them next to "How it works" shows how he works right before the steps of an assignment, and keeps the light and blue background pattern of the page unchanged.
+
+**Not changed (flagged)**
+- Maarten also sent his latest full CV (the Basico version). It was not used as the website CV, because it has his address, phone and private email, the old Demant wording the site softened on 2026-12-05, and the summary line about setting up a consulting company. Only its new values were copied over.
 
 ## 2026-12-05: Site is now fully about interim work, tighter sections, humbler wording
 **What changed**
