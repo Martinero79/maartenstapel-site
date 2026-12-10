@@ -4,6 +4,21 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-12-10: Ideas from the Azets Finance Leaders' Guide 2027, plus a personal touch
+**What changed**
+- Who I help, intro: adds "Or when your team is busy with a new system or AI project and the day-to-day still has to get done."
+- Who I help, PE-backed card: "a clear view of cash and working capital" becomes "a clear view of margins, cash and working capital".
+- What I do, Planning cycles card: now "Budget, rolling forecast and 3-year plan, with scenarios and cash flow planning, so leadership can look ahead and not only back."
+- What I do, Performance and variance card: recommendations now "help directors and leadership teams decide".
+- How it works, intro: you work with me directly, whether you find me yourself or through an agency: one person who gets to know your team, your numbers and how you like to work.
+- How it works, step 3: "Quick start" becomes "Short onboarding": a short introduction to priorities, deadlines and systems (SAP, HFM, Dynamics 365 or Excel), then I get to work. No promise of an instant start.
+- Get in touch: "You'll hear back from me personally, and quickly."
+- Hidden Danish draft: matching text for the onboarding step and the contact line (still switched off).
+
+**Why**
+- Azets' guide and its Future of Finance 2027 report say finance teams are expected to look ahead, support decisions, grow through margins and get more from existing teams and systems, often while busy with system and AI projects. The site now speaks to those needs in Maarten's own words, without claiming AI, automation or dashboard expertise and without quoting Azets.
+- Maarten wants clients to feel they get warm, direct contact with one consistent person. This is put positively; the Interim agencies card is unchanged.
+
 ## 2026-12-07: Vistra: "controls" becomes "commercial and operational KPIs"
 **What changed**
 - Track record, Vistra line on the website now ends "...into one group with consistent reporting and commercial and operational KPIs." (was "...reporting and controls.").
