@@ -4,6 +4,26 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-12-10: Reposition the site around the client's need, not a CV
+Builds on the Azets ideas pull request (#19), so merge that one first.
+
+**What changed**
+- Hero headline: "Interim Finance in Copenhagen" becomes "Interim finance cover in Copenhagen, so deadlines are met while your team is stretched." The headline is a bit smaller so the buttons stay in view.
+- Hero text now starts from the client's situation: "When a key finance role is empty or the team has too much on its plate, I step in, take ownership and get the work done..."
+- Removed the job-title line under the headline (Finance Business Partner · Business Controller · ...).
+- Employers now show as a small "Experience from" line under the hero text, instead of "CPA with 15+ years at...".
+- Hero buttons: "Get in touch" and "How it works". The CV download is still in the Experience section.
+- "What I do" becomes "What gets done". Roles in the new order: Business Controller, Finance Business Partner, FP&A, Financial Controller. A smaller line adds Finance Manager, Head of Finance, FP&A Manager and part-time CFO "in a smaller company or team", matching the FAQ.
+- Values moved from above How it works to below About.
+- "Track record" becomes "Selected experience": company name first, title smaller, two lines per role. Georg Jensen, Nilfisk-Advance and Maersk are folded into one "Earlier" line. Demant's cash result is still credited to the team.
+- Get in touch: "Tell me what's on your desk: the gap, the deadline and the timing. You'll hear back from me personally, and quickly."
+- Menu: "What gets done", "How it works" and a new "Experience" link. Structured data adds "Interim head of finance".
+
+**Why**
+- A former colleague said the site read like a CV and a job application. Clients should first see their own problem and why they would call me.
+- Maarten's own positioning: be there to solve the client's problem, even when I'm not the smartest person in the room. The tone stays humble: no claims to be better than clients, and no invented results, clients or testimonials.
+- The Danish draft (still switched off) has not been updated for these changes.
+
 ## 2026-12-10: FAQ, flexible terms and "clear numbers" (ideas from Azets' Interim Controller page)
 **What changed**
 - New "Questions and answers" section just above Get in touch, with six questions that open and close: which roles I take on (in order of experience; Finance Manager, Head of Finance, FP&A Manager and part-time CFO worded for smaller companies or teams), what an interim business controller does, financial vs business controller, how quickly I can start (short onboarding first), what if needs change, and direct vs through agencies.
