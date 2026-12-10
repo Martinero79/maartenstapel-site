@@ -4,6 +4,19 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-12-10: FAQ, flexible terms and "clear numbers" (ideas from Azets' Interim Controller page)
+**What changed**
+- New "Questions and answers" section just above Get in touch, with six questions that open and close: which roles I take on (in order of experience; Finance Manager, Head of Finance, FP&A Manager and part-time CFO worded for smaller companies or teams), what an interim business controller does, financial vs business controller, how quickly I can start (short onboarding first), what if needs change, and direct vs through agencies.
+- The same questions are added as FAQ structured data, so Google can understand them and may show them in search results.
+- How it works, "Agree scope and terms": adds "Flexibility from my side: variable hours are possible, and we can adjust along the way."
+- CFOs card: "...so deadlines are met, the numbers are clear and nothing falls through the cracks."
+- Search description now leads with "Interim business controller, finance business partner, FP&A and financial controller... with flexible hours". "Interim financial controller" and "Interim FP&A" added to the service list in the structured data.
+- No pricing or billing model anywhere: terms are agreed per client.
+- The hidden Danish draft has no FAQ text yet (it shows the English text if switched on).
+
+**Why**
+- Maarten's ask: take what fits from Azets' Interim Controller page, stay humble (no "results from day one"), no testimonials, and show flexibility.
+
 ## 2026-12-10: Ideas from the Azets Finance Leaders' Guide 2027, plus a personal touch
 **What changed**
 - Who I help, intro: adds "Or when your team is busy with a new system or AI project and the day-to-day still has to get done."
