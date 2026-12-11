@@ -4,12 +4,16 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
-## 2026-12-11: Hero names temporary cover (leave, vacancy, project) and short notice
+## 2026-12-11: Temporary cover in the hero, management reporting as strongest area
 **What changed**
 - Hero text under the headline now reads: "Temporary cover for maternity or parental leave, a vacancy or a project, at short notice. I step in, take ownership and get the work done: the close, the forecast and reporting to management and the board." (was "When a key finance role is empty or the team has too much on its plate, I step in, ...").
-- Hidden Danish draft: matching text (still switched off).
+- Hidden Danish draft: matching hero text (still switched off). The Danish draft for What gets done was already out of date and is not updated here.
+- What gets done: a new wide card above the others, "My strongest area: Management reporting", reading "Building new management reporting, or improving the reporting you already have, so leaders see what drives the numbers and can act on it."
+- "Close and reporting" card now ends "plus board reporting" (management reporting has its own card now).
+- "Projects and implementations" card now reads "The finance side of ERP, EPM and AI implementations, from planning and requirements through to testing, go-live and handover to the team."
 
 **Why**
+- Maarten sees management reporting as his particular strength and wants it to stand out, and he helps with ERP, EPM and AI implementations from the finance side.
 - Maarten wants it clear at first sight that he fills temporary and immediate needs, such as maternity cover and projects. Before, leave cover and projects were only named further down, in the Who I help intro.
 
 ## 2026-12-11: Excel models in the onboarding step, Georg Jensen in its own row
