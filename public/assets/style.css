@@ -140,3 +140,5 @@ a.card.link{color:inherit;display:block;text-decoration:none}a.card.link:hover{b
 .faq[open] summary::after{content:"–"}
 .faq p{margin:0 0 16px;color:var(--muted)}
 .hero h1{font-size:clamp(32px,4.4vw,54px)}
+.card.feature{grid-column:1/-1;border-top-color:var(--accent)}
+.card.feature .tag{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--accent);margin:0 0 6px}

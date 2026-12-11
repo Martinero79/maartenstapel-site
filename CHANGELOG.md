@@ -4,6 +4,22 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-12-11: Temporary cover in the hero, management reporting as strongest area, Why work with me
+**What changed**
+- Hero text under the headline now reads: "Temporary cover for maternity or parental leave, a vacancy or a project, at short notice. I step in, take ownership and get the work done: the close, the forecast and reporting to management and the board." (was "When a key finance role is empty or the team has too much on its plate, I step in, ...").
+- Hidden Danish draft: matching hero text (still switched off). The Danish draft for What gets done was already out of date and is not updated here.
+- What gets done: a new wide card above the others, "My strongest area: Management reporting", reading "Building new management reporting, or improving the reporting you already have, so leaders see what drives the numbers and can act on it."
+- "Close and reporting" card now ends "plus board reporting" (management reporting has its own card now).
+- "Projects and implementations" card now reads "The finance side of ERP, EPM and AI implementations, from planning and requirements through to testing, go-live and handover to the team."
+- Questions and answers, "financial controller vs business controller": the last part now reads "My background is mostly business controlling, with experience of the close as well. Monthly, quarterly and annual reporting has been a common thread throughout my career, in both business and financial control roles." (also in the search-engine FAQ data).
+- New "Why work with me" block at the top of the How it works part, with three cards: "You know who you get" (one person from the first call to the handover, who does the work and stays for the whole assignment), "Experience you can build on" (CPA, 15+ years at international groups such as Demant and A.P. Møller-Mærsk) and "Flexible from my side" (full-time or part-time, adjustable hours and length). Danish draft text added too (still switched off).
+
+**Why**
+- Maarten wants what sets him apart to be visible: clients know exactly who they get. Worded positively, without naming or knocking agencies or consultancies, since he also works through them.
+- Reporting has run through all of Maarten's roles, business and financial control alike, and he wants that said.
+- Maarten sees management reporting as his particular strength and wants it to stand out, and he helps with ERP, EPM and AI implementations from the finance side.
+- Maarten wants it clear at first sight that he fills temporary and immediate needs, such as maternity cover and projects. Before, leave cover and projects were only named further down, in the Who I help intro.
+
 ## 2026-12-11: Excel models in the onboarding step, Georg Jensen in its own row
 **What changed**
 - How it works, step "Short onboarding" now reads: "A short introduction to your priorities, deadlines and systems, and then I get to work. I'm at home in Excel, so I can work in your own Excel models and fine-tune them where it helps." (was "...and systems, such as SAP, HFM, Dynamics 365 or Excel, and then I get to work.").
