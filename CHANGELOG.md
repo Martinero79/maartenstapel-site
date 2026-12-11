@@ -11,8 +11,10 @@ Nothing goes live until Maarten merges the pull request himself.
 - What gets done: a new wide card above the others, "My strongest area: Management reporting", reading "Building new management reporting, or improving the reporting you already have, so leaders see what drives the numbers and can act on it."
 - "Close and reporting" card now ends "plus board reporting" (management reporting has its own card now).
 - "Projects and implementations" card now reads "The finance side of ERP, EPM and AI implementations, from planning and requirements through to testing, go-live and handover to the team."
+- Questions and answers, "financial controller vs business controller": the last part now reads "My background is mostly business controlling, with experience of the close as well. Monthly, quarterly and annual reporting has been a common thread throughout my career, in both business and financial control roles." (also in the search-engine FAQ data).
 
 **Why**
+- Reporting has run through all of Maarten's roles, business and financial control alike, and he wants that said.
 - Maarten sees management reporting as his particular strength and wants it to stand out, and he helps with ERP, EPM and AI implementations from the finance side.
 - Maarten wants it clear at first sight that he fills temporary and immediate needs, such as maternity cover and projects. Before, leave cover and projects were only named further down, in the Who I help intro.
 
