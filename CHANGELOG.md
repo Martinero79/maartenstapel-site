@@ -4,6 +4,19 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-12-11: Excel models in the onboarding step, Georg Jensen in its own row
+**What changed**
+- How it works, step "Short onboarding" now reads: "A short introduction to your priorities, deadlines and systems, and then I get to work. I'm at home in Excel, so I can work in your own Excel models and fine-tune them where it helps." (was "...and systems, such as SAP, HFM, Dynamics 365 or Excel, and then I get to work.").
+- Hidden Danish draft: matching text (still switched off).
+- Selected experience: Georg Jensen gets its own row, "2017–2019, Group Business Controller", placed between WSAudiology and Vistra, with the line "Business partner providing regional performance insight to management in a premium consumer brand." (taken from the CV). The "Earlier" row now covers only Nilfisk-Advance and A.P. Møller-Mærsk.
+
+**Why**
+- Maarten knows Excel well and wants to say he can work in and fine-tune the client's own Excel models. The old list of systems could read as claiming deep expertise in each of them.
+- Georg Jensen (2017–2019) came after Vistra, so it did not belong under "Earlier".
+
+**Not changed**
+- The Tools line under About still lists SAP BPC, BI/BW, HFM, Dynamics 365, Excel, PowerPoint and think-cell, since that describes tools used in past roles.
+
 ## 2026-12-10: Reposition the site around the client's need, not a CV
 Builds on the Azets ideas pull request (#19), so merge that one first.
 
