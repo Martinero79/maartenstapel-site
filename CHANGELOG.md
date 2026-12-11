@@ -4,6 +4,17 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-12-11: Short onboarding step names Excel models instead of a list of systems
+**What changed**
+- How it works, step "Short onboarding" now reads: "A short introduction to your priorities, deadlines and systems, and then I get to work. I'm at home in Excel, so I can work in your own Excel models and fine-tune them where it helps." (was "...and systems, such as SAP, HFM, Dynamics 365 or Excel, and then I get to work.").
+- Hidden Danish draft: matching text (still switched off).
+
+**Why**
+- Maarten knows Excel well and wants to say he can work in and fine-tune the client's own Excel models. The old list of systems could read as claiming deep expertise in each of them.
+
+**Not changed**
+- The Tools line under About still lists SAP BPC, BI/BW, HFM, Dynamics 365, Excel, PowerPoint and think-cell, since that describes tools used in past roles.
+
 ## 2026-12-10: Reposition the site around the client's need, not a CV
 Builds on the Azets ideas pull request (#19), so merge that one first.
 

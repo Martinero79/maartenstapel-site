@@ -33,7 +33,7 @@
     "approach.h": "Sådan arbejder jeg",
     "approach.lead": "Praktisk, struktureret og nem at arbejde sammen med. Jeg kommer hurtigt ind i opgaven og efterlader tingene i bedre orden, end jeg fandt dem.",
     "approach.1h": "Kort introduktion",
-    "approach.1p": "En kort introduktion til jeres prioriteter, deadlines og systemer, fx SAP, HFM, Dynamics 365 eller Excel, og så går jeg i gang.",
+    "approach.1p": "En kort introduktion til jeres prioriteter, deadlines og systemer, og så går jeg i gang. Jeg er stærk i Excel og kan arbejde i jeres egne Excel-modeller og finjustere dem, hvor det hjælper.",
     "approach.2h": "Praktisk levering",
     "approach.2p": "Jeg udfører selv arbejdet sammen med jeres team og holder jer opdateret om fremdrift og åbne punkter.",
     "approach.3h": "Ordentlig overdragelse",
