@@ -8,7 +8,7 @@
     "hero.status": "Ledig nu til interimopgaver",
     "hero.h1a": "Interim økonomi",
     "hero.h1b": "i København",
-    "hero.lead": "Jeg træder til, når jeres økonomiafdeling har brug for erfarne hænder: dækker en stilling, holder månedsafslutningen på sporet og får rapportering og revision gjort ordentligt.",
+    "hero.lead": "Midlertidig dækning ved barsel, en ledig stilling eller et projekt, med kort varsel. Jeg træder til, tager ejerskab og får arbejdet gjort: månedsafslutningen, prognosen og rapporteringen til ledelse og bestyrelse.",
     "cta.contact": "Kontakt mig",
     "cta.cv": "Download CV",
     "hero.who": "For CFO'er, økonomichefer, PE-ejede virksomheder og porteføljeselskaber samt rekrutteringsfirmaer.",
