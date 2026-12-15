@@ -4,6 +4,15 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-12-15: Softer wording on working directly or through an agency
+**What changed**
+- Why work with me, fourth card: title "Direct or through an agency" (was "Direct, with no one in between"), text "Whichever suits you best. If you come to me directly, we keep it simple: terms agreed between us, and your budget goes to the work itself."
+- Questions and answers, "Do you work directly or through agencies?": now "Both, whichever suits you. Either way, you work with me personally, from the first call to the handover. If you contact me yourself, we simply agree the terms between us." (also in the search-engine FAQ data).
+- Hidden Danish draft: matching card text (still switched off).
+
+**Why**
+- Maarten works both directly and through agencies, so both routes should feel equally welcome. The hint that coming directly gives good value stays, but only once, on the card.
+
 ## 2026-12-15: Working directly with me, with no one in between
 **What changed**
 - Why work with me: a fourth card, "Direct, with no one in between", reading "Engage me directly and we agree the terms between us. With no layer in between, your budget goes to the work itself." The three existing cards are unchanged; the block now shows four cards in a row on desktop.
