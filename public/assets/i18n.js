@@ -39,6 +39,8 @@
     "why.2p": "CPA-kvalificeret, med 15+ års erfaring med planlægning, rapportering og controlling i internationale koncerner som Demant og A.P. Møller-Mærsk.",
     "why.3h": "Fleksibel fra min side",
     "why.3p": "Fuld tid eller deltid, med timer og varighed, der kan tilpasses, når jeres behov ændrer sig.",
+    "why.4h": "Direkte, uden mellemled",
+    "why.4p": "Engagerer I mig direkte, aftaler vi vilkårene mellem os. Uden mellemled går jeres budget til selve arbejdet.",
     "approach.1h": "Kort introduktion",
     "approach.1p": "En kort introduktion til jeres prioriteter, deadlines og systemer, og så går jeg i gang. Jeg er stærk i Excel og kan arbejde i jeres egne Excel-modeller og finjustere dem, hvor det hjælper.",
     "approach.2h": "Praktisk levering",
