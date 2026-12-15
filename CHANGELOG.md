@@ -4,6 +4,17 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-12-15: Working directly with me, with no one in between
+**What changed**
+- Why work with me: a fourth card, "Direct, with no one in between", reading "Engage me directly and we agree the terms between us. With no layer in between, your budget goes to the work itself." The three existing cards are unchanged; the block now shows four cards in a row on desktop.
+- Questions and answers, "Do you work directly or through agencies?": the answer now adds "If you contact me yourself, we agree the terms between us, with no one in between, so your budget goes to the work itself." (also in the search-engine FAQ data).
+- Hidden Danish draft: matching text for the new card (still switched off).
+
+**Why**
+- Maarten wants it clear that clients who come to him directly get good value, because there is no middle layer, without sounding cheap. So the site says where the budget goes, not that he is cheaper, and shows no prices.
+- Agencies are not named or criticised, since interim agencies are also among the people he works with.
+- No 2027 launch discount on the site: a public discount can signal "unproven" and anchor the rate low. If needed, it can be offered privately in a proposal.
+
 ## 2026-12-11: Temporary cover in the hero, management reporting as strongest area, Why work with me
 **What changed**
 - Hero text under the headline now reads: "Temporary cover for maternity or parental leave, a vacancy or a project, at short notice. I step in, take ownership and get the work done: the close, the forecast and reporting to management and the board." (was "When a key finance role is empty or the team has too much on its plate, I step in, ...").
