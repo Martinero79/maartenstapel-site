@@ -4,6 +4,14 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-12-17: A personal line in About
+**What changed**
+- About: a new short paragraph after the opening introduction: "I enjoy stepping in where a finance team needs an extra pair of hands, and leaving the reporting clearer than I found it."
+- Hidden Danish draft: unchanged (the new line shows in English until a Danish version is written).
+
+**Why**
+- It says in Maarten's own words what he enjoys about interim work, which came out of the business plan exercise. It adds a personal touch while keeping the tone humble.
+
 ## 2026-12-15: Softer wording on working directly or through an agency
 **What changed**
 - Why work with me, fourth card: title "Direct or through an agency" (was "Direct, with no one in between"), text "Whichever suits you best. If you come to me directly, we keep it simple: terms agreed between us, and your budget goes to the work itself."
