@@ -4,6 +4,30 @@ Every change to the website is listed here: what changed and why.
 Each entry matches a pull request on GitHub, which holds the exact line-by-line changes.
 Nothing goes live until Maarten merges the pull request himself.
 
+## 2026-12-18: Humbler CV and nothing said twice
+**What changed**
+- Downloadable CV (PDF), mirroring the humbler wording of the latest consultant profile:
+  - Demant: "Part of the team as Demant reached ~80% EBIT-to-FCF conversion" (was "Contributed to…") and "Helped move board reporting to a shorter, more visual board pack" (was "Turned board reporting…").
+  - Georg Jensen: "Helped upgrade group management reporting…" and "Helped standardise… and implement core KPIs" (was "Upgraded…", "Standardised… and implemented").
+  - Vistra: "Part of the finance work to bring independent businesses into one group…" (was "Key financial lead…") and "Supported the board's review of a dual-track exit (PE or IPO)" (was "Evaluated…").
+  - Summary: "I step in when a finance team is stretched, keep the planning, close and reporting on track, and aim to leave the reporting a little better than I found it."
+  - Cover roles: "finance business partner, business controller or FP&A" (dropped "FP&A manager", not yet done as a role).
+  - The CV download link has a new version tag so browsers fetch the new file.
+- Website, so each point is made only once:
+  - "Pair of hands" now only in About; Who I help no longer repeats leave/vacancy cover (hero) or full-time/part-time (quick facts).
+  - "Full-time or part-time" only in the quick facts (removed from Why card, How it works step 2 and Get in touch).
+  - "Available immediately" only in the hero badge (quick facts now says "Start: Now"; agency card no longer says it).
+  - "15+ years" only in the quick facts; "CPA" in quick facts and About; employer names only in "Experience from" and Selected experience.
+  - "First call to the handover" and "one person" only in the first Why card (How it works intro and the agency FAQ reworded).
+  - Roles listed only under What gets done; the FAQ answer now explains where the experience lies instead of repeating the list.
+  - Quick start, flexibility and onboarding each explained once (FAQ answers shortened and reworded; search-engine FAQ data matches).
+  - "Deadlines are met" and "team is stretched" only in the hero headline; "take ownership" only in the hero.
+- Hidden Danish draft: unchanged (still switched off).
+
+**Why**
+- Maarten wants the CV as humble as the site: results like the FCF improvement were team work, not his alone.
+- Maarten's rule: nothing should be said twice on the site.
+
 ## 2026-12-17: A personal line in About
 **What changed**
 - About: a new short paragraph after the opening introduction: "I enjoy stepping in where a finance team needs an extra pair of hands, and leaving the reporting clearer than I found it."
