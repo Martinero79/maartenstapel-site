@@ -15,7 +15,7 @@ Nothing goes live until Maarten merges the pull request himself.
   - The CV download link has a new version tag so browsers fetch the new file.
 - Website, so each point is made only once:
   - "Pair of hands" now only in About; Who I help no longer repeats leave/vacancy cover (hero) or full-time/part-time (quick facts).
-  - "Full-time or part-time" only in the quick facts (removed from Why card, How it works step 2 and Get in touch).
+  - Quick facts, Type: "Interim, part-time (full-time also possible)", so part-time leads and full-time stays open. It is the only place the site mentions working hours (removed from Why card, How it works step 2 and Get in touch); the search-engine descriptions also put part-time first.
   - "Available immediately" only in the hero badge (quick facts now says "Start: Now"; agency card no longer says it).
   - "15+ years" only in the quick facts; "CPA" in quick facts and About; employer names only in "Experience from" and Selected experience.
   - "First call to the handover" and "one person" only in the first Why card (How it works intro and the agency FAQ reworded).
